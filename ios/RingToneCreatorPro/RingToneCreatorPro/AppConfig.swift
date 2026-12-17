@@ -5,7 +5,7 @@ enum AppConfig {
     static let displayName = "Ring Tone Creator Pro"
     static let bundleID = "co.eb28.ringtonecreatorpro"
     static let appVersion = "1.0.1"
-    static let buildNumber = "7"
+    static let buildNumber = "8"
     static let freeExportLimit = 3
     static let unlimitedProductID = "co.eb28.ringtonecreatorpro.unlimited.monthly"
     static let supportURL = URL(string: "https://eb28.co/ringtonecreatorpro/support/")!

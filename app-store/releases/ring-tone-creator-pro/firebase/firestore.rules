@@ -15,12 +15,12 @@ service cloud.firestore {
         && request.auth.uid == userId
         && validUserUpdate();
 
-      allow delete: if request.auth != null && request.auth.uid == userId;
+      allow delete: if false;
 
       function validUserUpdate() {
         let old = resource.data;
         let next = request.resource.data;
-        let changed = next.diff(old).changedKeys();
+        let changed = next.diff(old).affectedKeys();
 
         return !changed.hasAny(['email', 'createdAt', 'freeExportLimit'])
           && (

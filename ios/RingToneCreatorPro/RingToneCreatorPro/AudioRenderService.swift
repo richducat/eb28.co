@@ -1,4 +1,4 @@
-import AVFoundation
+@preconcurrency import AVFoundation
 import Foundation
 
 enum AudioRenderService {
@@ -6,7 +6,7 @@ enum AudioRenderService {
         try FileManager.default.createDirectory(at: URL.exportDirectory, withIntermediateDirectories: true)
 
         let sourceAsset = AVURLAsset(url: project.sourceURL)
-        guard !sourceAsset.hasProtectedContent else {
+        guard try await !sourceAsset.load(.hasProtectedContent) else {
             throw ToneError.protectedMedia
         }
 
@@ -20,8 +20,15 @@ enum AudioRenderService {
             throw ToneError.exportFailed
         }
 
-        let start = CMTime(seconds: max(0, project.trimStart), preferredTimescale: 600)
-        let duration = CMTime(seconds: min(40, max(1, project.clipDuration)), preferredTimescale: 600)
+        let sourceDuration = try await sourceAsset.load(.duration).seconds
+        guard sourceDuration.isFinite, project.trimStart.isFinite, project.trimEnd.isFinite,
+              project.fadeIn.isFinite, project.fadeOut.isFinite, project.trimStart >= 0 else {
+            throw ToneError.exportFailed
+        }
+        let length = min(40, project.clipDuration, sourceDuration - project.trimStart)
+        guard length > 0 else { throw ToneError.exportFailed }
+        let start = CMTime(seconds: project.trimStart, preferredTimescale: 600)
+        let duration = CMTime(seconds: length, preferredTimescale: 600)
         try compositionTrack.insertTimeRange(CMTimeRange(start: start, duration: duration), of: sourceTrack, at: .zero)
 
         let audioMix = AVMutableAudioMix()
@@ -32,13 +39,13 @@ enum AudioRenderService {
             parameters.setVolumeRamp(
                 fromStartVolume: 0,
                 toEndVolume: 1,
-                timeRange: CMTimeRange(start: .zero, duration: CMTime(seconds: min(project.fadeIn, project.clipDuration / 2), preferredTimescale: 600))
+                timeRange: CMTimeRange(start: .zero, duration: CMTime(seconds: min(project.fadeIn, length / 2), preferredTimescale: 600))
             )
         }
 
         if project.fadeOut > 0 {
-            let fadeDuration = min(project.fadeOut, project.clipDuration / 2)
-            let fadeStart = max(0, project.clipDuration - fadeDuration)
+            let fadeDuration = min(project.fadeOut, length / 2)
+            let fadeStart = max(0, length - fadeDuration)
             parameters.setVolumeRamp(
                 fromStartVolume: 1,
                 toEndVolume: 0,
@@ -56,14 +63,8 @@ enum AudioRenderService {
         }
 
         let safeName = project.title.sanitizedFilename
-        let m4aURL = URL.exportDirectory.appendingPathComponent("\(safeName)-\(UUID().uuidString.prefix(6)).m4a")
+        let m4aURL = URL.exportDirectory.appendingPathComponent("\(safeName)-\(UUID().uuidString).m4a")
         let m4rURL = m4aURL.deletingPathExtension().appendingPathExtension("m4r")
-        [m4aURL, m4rURL].forEach { url in
-            if FileManager.default.fileExists(atPath: url.path) {
-                try? FileManager.default.removeItem(at: url)
-            }
-        }
-
         exportSession.outputURL = m4aURL
         exportSession.outputFileType = .m4a
         exportSession.audioMix = audioMix

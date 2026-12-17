@@ -12,7 +12,7 @@ settings:
     SWIFT_VERSION: "6.0"
     SWIFT_STRICT_CONCURRENCY: minimal
     MARKETING_VERSION: "1.0.1"
-    CURRENT_PROJECT_VERSION: "7"
+    CURRENT_PROJECT_VERSION: "8"
 packages:
   Firebase:
     url: https://github.com/firebase/firebase-ios-sdk.git
@@ -56,12 +56,36 @@ targets:
         Release:
           RINGTONE_GAD_APPLICATION_IDENTIFIER: ca-app-pub-9665484869013517~5583873475
           RINGTONE_GAD_BANNER_AD_UNIT_ID: ca-app-pub-9665484869013517/3751917052
+  RingTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: RingToneCreatorPro
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: co.eb28.ringtonecreatorpro.tests
+  RingUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: RingToneCreatorPro
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: co.eb28.ringtonecreatorpro.uitests
 schemes:
   RingToneCreatorPro:
     build:
       targets:
         RingToneCreatorPro: all
+    test:
+      config: Debug
+      targets: [RingTests, RingUITests]
     run:
+      storeKitConfiguration: Tests/Unlimited.storekit
       config: Debug
     archive:
       config: Release

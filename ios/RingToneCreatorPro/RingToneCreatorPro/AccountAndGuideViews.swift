@@ -137,7 +137,9 @@ struct PaywallView: View {
                         }
                     }
                     .buttonStyle(GradientButtonStyle(disabled: isWorking))
-                    .disabled(isWorking)
+                    .disabled(isWorking || purchases.isTransacting || purchases.hasUnlimited)
+                    .onChange(of: purchases.hasUnlimited) { _, active in if active { dismiss() } }
+                    if let message = purchases.message { Text(message) }
 
                     Button("Restore Purchases") {
                         Task {

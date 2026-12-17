@@ -17,6 +17,7 @@
 		476587BFC08DF93869D489D3 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CBA66FBD72219E6C6933F23 /* LibraryView.swift */; };
 		49AAAE0DC25A9165566CF6CC /* CreateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A6DB976BE50C028437ABC4A /* CreateView.swift */; };
 		58C8C40D3F020DFEFB37E20E /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = D0BBA8752AA2FA3515B9D417 /* GoogleMobileAds */; };
+		5A06F09B27E9CE181E891357 /* RingUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8072B7B646C7ABAB7E3CBFC0 /* RingUITests.swift */; };
 		6D326366B53A802C820DF0EF /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907F574EFCC899964A450EB7 /* AuthView.swift */; };
 		71AB0E8E390ED836D359124E /* velvet-alert.wav in Resources */ = {isa = PBXBuildFile; fileRef = B2526EA0B8CA3C76B7490B9D /* velvet-alert.wav */; };
 		76F2A20B41E03139C365A6BF /* neon-pulse.wav in Resources */ = {isa = PBXBuildFile; fileRef = 9D4952FB8C55B3112616335A /* neon-pulse.wav */; };
@@ -24,8 +25,10 @@
 		7ADB2A14B769205C44816E6E /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 14DB9F041408FDE721DB8443 /* FirebaseFirestore */; };
 		7D1B303892A395BBB583DEF1 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786CAAE32483CB66DAA00F66 /* LibraryStore.swift */; };
 		8077E06B6FE148E12741DBDD /* orbit-tone.wav in Resources */ = {isa = PBXBuildFile; fileRef = 6DFB90A66DCA9B8948FB4EF5 /* orbit-tone.wav */; };
+		87030BC27EDA94CA5DA18181 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B7A204B332D7AB347D3BCD1A /* PrivacyInfo.xcprivacy */; };
 		96F00E22A2BA5C90C5C2F05A /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AF483ECA67DAE4D752D9767 /* AppConfig.swift */; };
 		9BDB247DC93BDDBD19D89594 /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1732B893C035C8543004EA05 /* EditorView.swift */; };
+		9DC401C9E396AEC8894255B7 /* RingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3075A940C2286265C3B18416 /* RingTests.swift */; };
 		B0378915E7775B5375FFDCCA /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B3091F263AA45B337A5B027 /* Models.swift */; };
 		B24F6565FBA72F29C1B6C3D8 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C6304E052C8096F5BEF5100 /* PurchaseManager.swift */; };
 		B92C9B5DAE10DD5EFE74B5B5 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15E17C53ECEA0D1476506EF5 /* RootView.swift */; };
@@ -33,11 +36,29 @@
 		C52F44DA789D48E68B930FBC /* focus-tap.wav in Resources */ = {isa = PBXBuildFile; fileRef = 52A544C40FF0CF99028661F1 /* focus-tap.wav */; };
 		C8D492B63D2587625D4F7E24 /* AuthSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C83923E5349B93C016F290E /* AuthSession.swift */; };
 		D21B4B8B9049FF27C3AE806E /* AudioRenderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C450B1D46A5D2C60D74D2F2 /* AudioRenderService.swift */; };
+		D39F3C42FFF51BF5A6DEB5BD /* Unlimited.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 53FC37D36D644D9B854425EB /* Unlimited.storekit */; };
 		DAE85359A52FD4EA1B73A25B /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = A564A7B70C17292E25A781A1 /* FirebaseCore */; };
 		DC0205701E238A6F12B9AD69 /* golden-rise.wav in Resources */ = {isa = PBXBuildFile; fileRef = 779C081CCF1E065C712ED7E0 /* golden-rise.wav */; };
 		F540E15C69AA8F6E62674FD1 /* AccountAndGuideViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADD9387BA4949CF0BA573B2B /* AccountAndGuideViews.swift */; };
 		FD07CE0647AFCFCA23C8019C /* GoogleUserMessagingPlatform in Frameworks */ = {isa = PBXBuildFile; productRef = F0A9AAF7B73BC42F012D11D2 /* GoogleUserMessagingPlatform */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4DC23BD3C8862D3008ECF317 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 72A262D380162A2869C9D830 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9EF44678DBDC62673F099B83;
+			remoteInfo = RingToneCreatorPro;
+		};
+		7EFBB9146BB7283EC1D37B75 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 72A262D380162A2869C9D830 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9EF44678DBDC62673F099B83;
+			remoteInfo = RingToneCreatorPro;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		122D105B4C1A8F354F991B3E /* platinum-chime.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "platinum-chime.wav"; sourceTree = "<group>"; };
@@ -45,11 +66,14 @@
 		1732B893C035C8543004EA05 /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
 		1C450B1D46A5D2C60D74D2F2 /* AudioRenderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRenderService.swift; sourceTree = "<group>"; };
 		20962175EFEB722FE86A1987 /* BrowseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrowseView.swift; sourceTree = "<group>"; };
+		2C2D00D2E1733E1CAD0DCF3B /* RingUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2C6304E052C8096F5BEF5100 /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
+		3075A940C2286265C3B18416 /* RingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingTests.swift; sourceTree = "<group>"; };
 		3A6DB976BE50C028437ABC4A /* CreateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateView.swift; sourceTree = "<group>"; };
 		458343072AA068A30CC699FF /* RingToneCreatorPro.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RingToneCreatorPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4AF483ECA67DAE4D752D9767 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
 		52A544C40FF0CF99028661F1 /* focus-tap.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "focus-tap.wav"; sourceTree = "<group>"; };
+		53FC37D36D644D9B854425EB /* Unlimited.storekit */ = {isa = PBXFileReference; path = Unlimited.storekit; sourceTree = "<group>"; };
 		58A1D2A19D7C96A6BA69A781 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		5C83923E5349B93C016F290E /* AuthSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthSession.swift; sourceTree = "<group>"; };
 		5CBA66FBD72219E6C6933F23 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
@@ -57,13 +81,16 @@
 		779C081CCF1E065C712ED7E0 /* golden-rise.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "golden-rise.wav"; sourceTree = "<group>"; };
 		786CAAE32483CB66DAA00F66 /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
 		7B3091F263AA45B337A5B027 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		8072B7B646C7ABAB7E3CBFC0 /* RingUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingUITests.swift; sourceTree = "<group>"; };
 		8A7D259CCF53CFF14F729D6E /* RingToneCreatorProApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingToneCreatorProApp.swift; sourceTree = "<group>"; };
 		8C550DF25327AC2AB4D81771 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		907F574EFCC899964A450EB7 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		946327B63C160DD2314AB09B /* RingTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9D4952FB8C55B3112616335A /* neon-pulse.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "neon-pulse.wav"; sourceTree = "<group>"; };
 		ADD9387BA4949CF0BA573B2B /* AccountAndGuideViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountAndGuideViews.swift; sourceTree = "<group>"; };
 		AECD29709AF91022A3CF929A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B2526EA0B8CA3C76B7490B9D /* velvet-alert.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = "velvet-alert.wav"; sourceTree = "<group>"; };
+		B7A204B332D7AB347D3BCD1A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		C2588FA5EE80AC4161183AED /* AdMobManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdMobManager.swift; sourceTree = "<group>"; };
 		D9F2295A7AB328C7D79A9B5F /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = RINGTONE_FIREBASE_DIR; };
 		F0D7AB3B23C5691EBA1F7E78 /* ProView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProView.swift; sourceTree = "<group>"; };
@@ -88,7 +115,9 @@
 		7E722E6244E1B2007E49D4D1 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				946327B63C160DD2314AB09B /* RingTests.xctest */,
 				458343072AA068A30CC699FF /* RingToneCreatorPro.app */,
+				2C2D00D2E1733E1CAD0DCF3B /* RingUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -112,6 +141,7 @@
 				786CAAE32483CB66DAA00F66 /* LibraryStore.swift */,
 				5CBA66FBD72219E6C6933F23 /* LibraryView.swift */,
 				7B3091F263AA45B337A5B027 /* Models.swift */,
+				B7A204B332D7AB347D3BCD1A /* PrivacyInfo.xcprivacy */,
 				F0D7AB3B23C5691EBA1F7E78 /* ProView.swift */,
 				2C6304E052C8096F5BEF5100 /* PurchaseManager.swift */,
 				8A7D259CCF53CFF14F729D6E /* RingToneCreatorProApp.swift */,
@@ -142,10 +172,29 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
+		B00DFB68CDB8FED85FD9F1CF /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				8072B7B646C7ABAB7E3CBFC0 /* RingUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		C18B05D9BB556984DA12205C /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				3075A940C2286265C3B18416 /* RingTests.swift */,
+				53FC37D36D644D9B854425EB /* Unlimited.storekit */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
 		CE4BAF466F68ED559AB3F088 = {
 			isa = PBXGroup;
 			children = (
 				9886A69E134CE4B223EBD5A4 /* RingToneCreatorPro */,
+				C18B05D9BB556984DA12205C /* Tests */,
+				B00DFB68CDB8FED85FD9F1CF /* UITests */,
 				7E722E6244E1B2007E49D4D1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -177,6 +226,43 @@
 			productReference = 458343072AA068A30CC699FF /* RingToneCreatorPro.app */;
 			productType = "com.apple.product-type.application";
 		};
+		A944B17DF7F6724AA84BE225 /* RingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4EE7C1EB8702741C1D99A3F9 /* Build configuration list for PBXNativeTarget "RingTests" */;
+			buildPhases = (
+				02DBFDA88A490C6A7F579F10 /* Sources */,
+				3842DEC3A73A34D07F37F1F1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				720FC6DD649AD4F1E5BBA429 /* PBXTargetDependency */,
+			);
+			name = RingTests;
+			packageProductDependencies = (
+			);
+			productName = RingTests;
+			productReference = 946327B63C160DD2314AB09B /* RingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EB86D81F2205BAECEC328F54 /* RingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ED294A5B865DC824CF729790 /* Build configuration list for PBXNativeTarget "RingUITests" */;
+			buildPhases = (
+				A2CF77F4D096343D8F513A18 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DB2CE4D9DA5AECB643E62564 /* PBXTargetDependency */,
+			);
+			name = RingUITests;
+			packageProductDependencies = (
+			);
+			productName = RingUITests;
+			productReference = 2C2D00D2E1733E1CAD0DCF3B /* RingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -189,6 +275,9 @@
 					9EF44678DBDC62673F099B83 = {
 						DevelopmentTeam = WN3K69XEP4;
 						ProvisioningStyle = Automatic;
+					};
+					EB86D81F2205BAECEC328F54 = {
+						TestTargetID = 9EF44678DBDC62673F099B83;
 					};
 				};
 			};
@@ -212,17 +301,28 @@
 			projectRoot = "";
 			targets = (
 				9EF44678DBDC62673F099B83 /* RingToneCreatorPro */,
+				A944B17DF7F6724AA84BE225 /* RingTests */,
+				EB86D81F2205BAECEC328F54 /* RingUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		3842DEC3A73A34D07F37F1F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D39F3C42FFF51BF5A6DEB5BD /* Unlimited.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EF5A96EC27E545ACD76BB61C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				302A07A9EED1564BB41AC0B3 /* Assets.xcassets in Resources */,
 				16E32ACCFD2945C5B1174253 /* GoogleService-Info.plist in Resources */,
+				87030BC27EDA94CA5DA18181 /* PrivacyInfo.xcprivacy in Resources */,
 				C52F44DA789D48E68B930FBC /* focus-tap.wav in Resources */,
 				DC0205701E238A6F12B9AD69 /* golden-rise.wav in Resources */,
 				76F2A20B41E03139C365A6BF /* neon-pulse.wav in Resources */,
@@ -235,6 +335,22 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		02DBFDA88A490C6A7F579F10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9DC401C9E396AEC8894255B7 /* RingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2CF77F4D096343D8F513A18 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A06F09B27E9CE181E891357 /* RingUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F8516175C327109C40D3C812 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -261,7 +377,54 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		720FC6DD649AD4F1E5BBA429 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9EF44678DBDC62673F099B83 /* RingToneCreatorPro */;
+			targetProxy = 4DC23BD3C8862D3008ECF317 /* PBXContainerItemProxy */;
+		};
+		DB2CE4D9DA5AECB643E62564 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9EF44678DBDC62673F099B83 /* RingToneCreatorPro */;
+			targetProxy = 7EFBB9146BB7283EC1D37B75 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		24843539F65B28D2E193D090 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.eb28.ringtonecreatorpro.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RingToneCreatorPro.app/RingToneCreatorPro";
+			};
+			name = Release;
+		};
+		4380EC1554BEBBF4BCCB1CFB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.eb28.ringtonecreatorpro.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RingToneCreatorPro.app/RingToneCreatorPro";
+			};
+			name = Debug;
+		};
 		62D0BD1D7062A9B6EA9596AB /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -296,7 +459,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -342,6 +505,23 @@
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
+		};
+		C80AD9B5AD0B7558AC99DE23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.eb28.ringtonecreatorpro.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RingToneCreatorPro;
+			};
+			name = Release;
 		};
 		D5062E77668835A7B3AF7EA1 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -399,7 +579,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -431,9 +611,35 @@
 			};
 			name = Debug;
 		};
+		E4B70D3D8ACDC9EF069C4082 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = co.eb28.ringtonecreatorpro.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RingToneCreatorPro;
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		4EE7C1EB8702741C1D99A3F9 /* Build configuration list for PBXNativeTarget "RingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4380EC1554BEBBF4BCCB1CFB /* Debug */,
+				24843539F65B28D2E193D090 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		5A6564EB50F37302E8F4187A /* Build configuration list for PBXNativeTarget "RingToneCreatorPro" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -448,6 +654,15 @@
 			buildConfigurations = (
 				D6155C80B590226A7429C024 /* Debug */,
 				62D0BD1D7062A9B6EA9596AB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		ED294A5B865DC824CF729790 /* Build configuration list for PBXNativeTarget "RingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4B70D3D8ACDC9EF069C4082 /* Debug */,
+				C80AD9B5AD0B7558AC99DE23 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

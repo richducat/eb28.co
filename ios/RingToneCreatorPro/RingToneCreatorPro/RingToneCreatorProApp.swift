@@ -21,6 +21,13 @@ struct RingToneCreatorProApp: App {
                 .environment(ads)
                 .preferredColorScheme(.dark)
                 .task {
+                    #if DEBUG && targetEnvironment(simulator)
+                    if ProcessInfo.processInfo.arguments.contains("-editor-fixture") {
+                        await purchases.configure()
+                        await library.importStarterTone(library.starterTones[0])
+                        return
+                    }
+                    #endif
                     await auth.start()
                     await purchases.configure()
                     ads.startIfPossible()

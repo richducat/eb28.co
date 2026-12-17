@@ -1,0 +1,4 @@
+{
+  "functions": {"source": "functions", "codebase": "ringtone"},
+  "firestore": {"rules": "firestore.rules"}
+}

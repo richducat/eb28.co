@@ -1,0 +1,46 @@
+{
+  "identifier": "CDDE0321-56AD-4A2E-A805-2B31C25653DC",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "1001",
+      "localizations": [],
+      "name": "Unlimited",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "0.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "1002",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Unlimited exports and no ads",
+              "displayName": "Unlimited Monthly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "co.eb28.ringtonecreatorpro.unlimited.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Unlimited",
+          "subscriptionGroupID": "1001",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

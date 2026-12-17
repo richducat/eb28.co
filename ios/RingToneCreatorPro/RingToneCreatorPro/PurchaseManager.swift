@@ -14,6 +14,8 @@ final class PurchaseManager {
     var products: [Product] = []
     var entitledProductIDs: Set<String> = []
     var isLoading = false
+    private(set) var isTransacting = false
+    private var generation = 0
     var message: String?
 
     @ObservationIgnored private var updatesTask: Task<Void, Never>?
@@ -55,6 +57,9 @@ final class PurchaseManager {
     }
 
     func purchaseUnlimited() async -> PurchaseResultState {
+        guard !isTransacting else { return .pending }
+        isTransacting = true
+        defer { isTransacting = false }
         if products.isEmpty {
             await loadProducts()
         }
@@ -70,8 +75,12 @@ final class PurchaseManager {
             switch result {
             case .success(let verification):
                 let transaction = try checkVerified(verification)
-                entitledProductIDs.insert(transaction.productID)
                 await transaction.finish()
+                await refreshEntitlements()
+                guard hasUnlimited else {
+                    message = "Waiting for subscription confirmation."
+                    return .pending
+                }
                 message = "Unlimited exports are active."
                 return .success
             case .userCancelled:
@@ -93,9 +102,15 @@ final class PurchaseManager {
     }
 
     func restorePurchases() async {
+        guard !isTransacting else { return }
+        isTransacting = true
+        defer { isTransacting = false }
         do {
-            try await AppStore.sync()
             await refreshEntitlements()
+            if !hasUnlimited {
+                try await AppStore.sync()
+                await refreshEntitlements()
+            }
             message = hasUnlimited ? "Unlimited exports restored." : "No active unlimited subscription was found."
         } catch {
             message = "Restore failed. Please try again."
@@ -103,11 +118,14 @@ final class PurchaseManager {
     }
 
     func refreshEntitlements() async {
+        generation += 1
+        let snapshot = generation
         var activeIDs = Set<String>()
         for await result in Transaction.currentEntitlements {
             guard let transaction = try? checkVerified(result) else { continue }
             activeIDs.insert(transaction.productID)
         }
+        guard snapshot == generation else { return }
         entitledProductIDs = activeIDs
     }
 
@@ -117,6 +135,9 @@ final class PurchaseManager {
             return
         }
         await refreshEntitlements()
+        if transaction.productID == AppConfig.unlimitedProductID {
+            message = hasUnlimited ? "Unlimited exports are active." : "Unlimited is no longer active."
+        }
         await transaction.finish()
     }
 

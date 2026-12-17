@@ -99,7 +99,7 @@ struct ToneProject: Identifiable, Codable, Hashable {
     }
 
     static func new(title: String, kind: ToneSourceKind, sourceURL: URL, duration: Double, waveform: [Double]) -> ToneProject {
-        let end = min(max(duration, 1), 30)
+        let end = min(duration, 30)
         return ToneProject(
             id: UUID(),
             title: title,

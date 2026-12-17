@@ -6,6 +6,7 @@ struct ProView: View {
     @Environment(LibraryStore.self) private var library
     @Environment(AdMobManager.self) private var ads
     @State private var isWorking = false
+    @State private var showingDeleteConfirmation = false
 
     var body: some View {
         ScrollView {
@@ -40,6 +41,7 @@ struct ProView: View {
                         .buttonStyle(GradientButtonStyle(disabled: purchases.hasUnlimited || isWorking))
                         .disabled(purchases.hasUnlimited || isWorking)
 
+                        FeedbackOffer()
                         Button("Restore Purchases") {
                             Task {
                                 await purchases.restorePurchases()
@@ -81,7 +83,7 @@ struct ProView: View {
                         .tint(Theme.cyan)
 
                         Button("Delete Account") {
-                            Task { await auth.deleteAccount() }
+                            showingDeleteConfirmation = true
                         }
                         .buttonStyle(.bordered)
                         .tint(.red)
@@ -97,6 +99,7 @@ struct ProView: View {
             }
             .padding(16)
         }
+        .sheet(isPresented: $showingDeleteConfirmation) { DeleteAccountView() }
     }
 
     private func purchase() async {
@@ -127,6 +130,25 @@ struct FeatureRow: View {
                     .font(.caption)
                     .foregroundStyle(Theme.muted)
             }
+        }
+    }
+}
+
+import StoreKit
+
+// Configure only when the private survey issues Apple one-time codes.
+struct FeedbackOffer: View {
+    @State private var redeem = false
+    var body: some View {
+        if let value = Bundle.main.object(forInfoDictionaryKey: "FeedbackOfferSurvey") as? String,
+           let survey = URL(string: value), survey.scheme == "https", survey.host != nil {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("Help us improve").font(.headline)
+                Text("New subscribers can share private feedback for one free month of Unlimited. No public review required. Access ends automatically after one month.")
+                Link("Give feedback and get a code", destination: survey)
+                Button("Redeem my code") { redeem = true }
+            }
+            .offerCodeRedemption(isPresented: $redeem)
         }
     }
 }

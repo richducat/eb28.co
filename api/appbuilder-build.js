@@ -1,4 +1,4 @@
-const DEFAULT_MODEL = process.env.APPBUILDER_MODEL || 'gpt-4.1-mini';
+const DEFAULT_MODEL = process.env.APPBUILDER_MODEL || 'gpt-6-luna';
 const CRITIC_MODEL = process.env.APPBUILDER_CRITIC_MODEL || DEFAULT_MODEL;
 const MAX_HISTORY_ITEMS = 8;
 const MAX_FILE_CONTEXT = 8;
@@ -920,7 +920,6 @@ async function generateWithOpenAI({
     },
     body: JSON.stringify({
       model: DEFAULT_MODEL,
-      temperature: criticFeedback ? 0.2 : 0.28,
       response_format: {
         type: 'json_schema',
         json_schema: schema,
@@ -1015,7 +1014,6 @@ async function runCriticPass({ prompt, rawPrompt, config, referenceImage, varian
     },
     body: JSON.stringify({
       model: CRITIC_MODEL,
-      temperature: 0.1,
       response_format: {
         type: 'json_schema',
         json_schema: schema,

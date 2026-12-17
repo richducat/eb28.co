@@ -1,4 +1,4 @@
-const MODEL = process.env.CADETCATCH_OPENAI_MODEL || 'gpt-5-nano';
+const MODEL = process.env.CADETCATCH_OPENAI_MODEL || 'gpt-6-luna';
 const OPENAI_ENDPOINT = 'https://api.openai.com/v1/responses';
 
 function readBody(req) {

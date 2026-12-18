@@ -405,9 +405,14 @@ function baseStyles() {
       border-radius: .5rem;
     }
     .cta p { color: #cbd5e1; }
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      margin-top: 1rem;
+    }
     .cta a {
       display: inline-flex;
-      margin-top: .75rem;
       background: #fff;
       color: #0f172a;
       text-decoration: none;
@@ -472,7 +477,7 @@ function renderHead({ title, description, canonicalUrl, ogType = 'website', stru
     <meta name="twitter:image" content="${SITE_ORIGIN}/assets/execution_grid.png" />
     <style>${baseStyles()}</style>
     ${structuredData.length ? `<script type="application/ld+json">${JSON.stringify(structuredData).replace(/</g, '\\u003c')}</script>` : ''}
-    <script>(function(){fetch('/analytics-config.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(cfg){var id=cfg&&String(cfg.ga4MeasurementId||'').trim();if(!id)return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);document.head.appendChild(s);window.dataLayer=window.dataLayer||[];function gtag(){window.dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config',id);}).catch(function(){});})();</script>
+    <script>(function(){window.dataLayer=window.dataLayer||[];function track(name,detail){var payload=detail||{};if(typeof window.gtag==='function'){window.gtag('event',name,payload);return;}window.__eb28PendingGa4Events=window.__eb28PendingGa4Events||[];window.__eb28PendingGa4Events.push({eventName:name,detail:payload});}document.addEventListener('click',function(event){var node=event.target&&event.target.closest?event.target.closest('[data-ga-event]'):null;if(!node)return;var name=node.getAttribute('data-ga-event');if(!name)return;track(name,{method:'click',link_url:node.getAttribute('href')||'',page_path:location.pathname});});function flush(){var pending=window.__eb28PendingGa4Events||[];window.__eb28PendingGa4Events=[];pending.forEach(function(item){if(item&&item.eventName)window.gtag('event',item.eventName,item.detail||{});});}fetch('/analytics-config.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(cfg){var id=cfg&&String(cfg.ga4MeasurementId||'').trim();if(!id){window.__eb28PendingGa4Events=[];return;}var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);document.head.appendChild(s);function gtag(){window.dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config',id);flush();}).catch(function(){});})();</script>
   `;
 }
 
@@ -803,7 +808,11 @@ function renderArticlePage(article, allArticles) {
             <section class="cta">
               <h2>Turn this into a lead system</h2>
               <p>EB28 builds the website, local SEO, private AI, and follow-up automation needed to turn organic traffic into customers.</p>
-              <a href="/melbournewebstudio/#quiz">Start the project brief</a>
+              <p>Not sure where your website or local SEO stands? Book a free 20-minute AI checkup. We'll look at your site, your Google visibility, and where leads slip away, then tell you what to fix first.</p>
+              <div class="cta-actions">
+                <a href="/melbournewebstudio/#quiz">Start the project brief</a>
+                <a href="/local-ai/#checkup" data-ga-event="ai_checkup_request">Book my free AI checkup</a>
+              </div>
             </section>
           </article>
 

@@ -669,13 +669,16 @@ function buildArticle(topic, { date, slot, runId, existingArticle = null }) {
   const messaging = getClusterMessaging(cluster);
   const details = getClusterQualityDetails(cluster);
   const existingTitle = existingArticle?.title || '';
-  const title = titleHasKeywordTerms(existingTitle, keyword)
+  const preserveSeoMeta = existingArticle?.lockedSeoMeta === true && existingTitle && existingArticle?.description;
+  const title = preserveSeoMeta
     ? existingTitle
-    : titleHasKeywordTerms(topic.title, keyword)
-      ? topic.title
-      : keywordLedTitle(keyword, topic.title || existingTitle);
+    : titleHasKeywordTerms(existingTitle, keyword)
+      ? existingTitle
+      : titleHasKeywordTerms(topic.title, keyword)
+        ? topic.title
+        : keywordLedTitle(keyword, topic.title || existingTitle);
   const slug = existingArticle?.slug || slugify(topic.title);
-  const description = buildDescription(keyword);
+  const description = preserveSeoMeta ? existingArticle.description : buildDescription(keyword);
   const article = {
     ...(existingArticle || {}),
     contentVersion: CONTENT_QUALITY_VERSION,

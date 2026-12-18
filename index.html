@@ -71,6 +71,11 @@
             window.gtag = gtag;
             gtag('js', new Date());
             gtag('config', id);
+            var pending = window.__eb28PendingGa4Events || [];
+            window.__eb28PendingGa4Events = [];
+            pending.forEach(function (item) {
+              if (item && item.eventName) gtag('event', item.eventName, item.detail || {});
+            });
           })
           .catch(function () {});
       })();

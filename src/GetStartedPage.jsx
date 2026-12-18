@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 
 import { submitLeadCapture } from './leadCapture.js';
+import { trackGa4Event } from './ga4.js';
 import {
   GROWTH_HOSTING_FULL_LABEL,
   GROWTH_HOSTING_SHORT_LABEL,
@@ -482,6 +483,11 @@ export default function GetStartedPage() {
         sourcePage: referral.entryUrl || 'https://eb28.co/get-started/',
         consent: 'User requested contact about this project by their selected contact method.',
         _subject: `[EB28 CLIENT INTAKE] ${contact.businessName}: ${selectedServices.map(serviceLabel).join(', ')}`,
+      });
+      trackGa4Event('guided_brief_submit', {
+        method: 'submit',
+        next_step: nextStep,
+        page_path: typeof window === 'undefined' ? '/get-started/' : window.location.pathname,
       });
       setStatus('success');
       setPhase('success');

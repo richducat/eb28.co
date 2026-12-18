@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowRight, Check, Menu, MessageSquare, PhoneMissed, X } from 'lucide-react';
 import { submitLeadCapture } from './leadCapture.js';
+import { trackGa4Event } from './ga4.js';
 import { LOCAL_AI_FOUNDING_OFFER, LOCAL_AI_PACKAGES, formatUsd } from './localAiOffer.js';
 
 const CONTACT_EMAIL = 'social@eb28.co';
@@ -113,6 +114,10 @@ function CheckupForm() {
         sourcePage: typeof window === 'undefined' ? 'https://eb28.co/local-ai/' : window.location.href,
         consent: 'User asked EB28 to contact them about a free AI checkup by their preferred method.',
         _subject: `[EB28 AI CHECKUP] ${form.businessName || form.name}: ${timeSinks.join(', ') || 'not specified'}`,
+      });
+      trackGa4Event('ai_checkup_request', {
+        method: 'submit',
+        page_path: typeof window === 'undefined' ? '/local-ai/' : window.location.pathname,
       });
       setStatus('success');
     } catch (submissionError) {

@@ -181,9 +181,9 @@ const ROUTE_META = {
         ...BASE_ROUTE_META,
         key: 'home',
         path: '/',
-        title: 'EB28 | AI Setup & Websites for Local Businesses in Melbourne, FL',
+        title: 'Web Design & SEO in Melbourne, FL | EB28',
         description:
-            'EB28 sets up plain-English AI for Melbourne and Brevard businesses — missed-call text-back, lead follow-up, reviews, and invoice reminders at fixed prices — plus websites from $800.',
+            'Melbourne, FL web design and local SEO by EB28. Fast, mobile-friendly websites built to bring in calls and leads, plus plain-English AI follow-up for Brevard.',
         image: DEFAULT_IMAGE,
         includeInSitemap: true,
         structuredData: [
@@ -395,9 +395,9 @@ const ROUTE_META = {
         key: 'melbournewebstudio',
         path: '/melbournewebstudio/',
         canonicalUrlOverride: MELBOURNE_WEB_STUDIO_CANONICAL_URL,
-        title: 'Melbourne Web Studio | Website Included + $98/mo Annual Hosting',
+        title: 'Melbourne FL Web Design & Local SEO | Melbourne Web Studio',
         description:
-            'EB28 includes the custom website build with 12 months of Growth Hosting paid upfront at $1,176 total ($98/month). Website-only is $800 one-time.',
+            'Melbourne Web Studio by EB28 builds custom, mobile-friendly websites and local SEO for Melbourne and Brevard County businesses. Start with a free project brief.',
         image: DEFAULT_IMAGE,
         siteName: 'Melbourne Web Studio',
         themeColor: '#ffffff',

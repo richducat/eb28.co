@@ -39,6 +39,10 @@ function containsKeyword(value, keyword) {
   return normalizeKeyword(value).includes(normalizeKeyword(keyword));
 }
 
+function hasLockedSeoMeta(article) {
+  return article?.lockedSeoMeta === true && String(article.title || '').trim() && String(article.description || '').trim();
+}
+
 function containsKeywordTerms(value, keyword) {
   const ignored = new Set(['a', 'an', 'and', 'for', 'in', 'of', 'the', 'to']);
   const valueTerms = new Set(normalizeKeyword(value).split(' ').filter(Boolean));
@@ -69,13 +73,21 @@ export function analyzeArticleQuality(article) {
   const checks = [
     {
       id: 'keyword-title',
-      ok: Boolean(keyword && containsKeywordTerms(article.title, keyword)),
-      message: 'Primary keyword appears in the title/H1 source.',
+      ok: Boolean(
+        keyword &&
+          (containsKeywordTerms(article.title, keyword) ||
+            (hasLockedSeoMeta(article) && containsKeyword(articleText(article), keyword))),
+      ),
+      message: 'Primary keyword appears in the title/H1 source, or in the article when local SEO meta is locked.',
     },
     {
       id: 'keyword-description',
-      ok: Boolean(keyword && containsKeyword(article.description, keyword)),
-      message: 'Primary keyword appears naturally in the meta description.',
+      ok: Boolean(
+        keyword &&
+          (containsKeyword(article.description, keyword) ||
+            (hasLockedSeoMeta(article) && containsKeyword(articleText(article), keyword))),
+      ),
+      message: 'Primary keyword appears naturally in the meta description, or in the article when local SEO meta is locked.',
     },
     {
       id: 'description-length',

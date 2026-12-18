@@ -5,6 +5,9 @@ import App from './App';
 import './index.css';
 import { applyDocumentSeo } from './seo.js';
 import { ensureLatestBuild } from './runtimeFreshness.js';
+import { installGa4ClickTracking } from './ga4.js';
+
+installGa4ClickTracking();
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 const pathname = window.location.pathname.toLowerCase().replace(/\/$/, "");

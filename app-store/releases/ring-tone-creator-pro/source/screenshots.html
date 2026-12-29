@@ -1,0 +1,59 @@
+<!doctype html><meta charset="utf-8">
+<!-- App Store screenshots. The phone screens recreate the SwiftUI views in ios/RingToneCreatorPro. ?s=1..6 picks one. -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1290px;height:2796px;overflow:hidden;font-family:Inter,"Helvetica Neue",Arial,sans-serif;color:#fff;position:relative}
+.cap{position:absolute;top:150px;left:70px;right:70px;text-align:center;font-family:"Inter Display",Inter,sans-serif;font-weight:800;font-size:142px;line-height:1.02;letter-spacing:-4px}
+.sub{position:absolute;top:478px;left:40px;right:40px;text-align:center;font-weight:600;font-size:54px;line-height:1.25}
+.phone{position:absolute;left:130px;top:650px;width:1030px;height:2300px;border-radius:150px;background:#0b0c10;padding:26px;box-shadow:0 50px 110px rgba(0,0,0,.38)}
+.scr{width:402px;height:900px;zoom:2.4328;border-radius:51px;overflow:hidden;position:relative;background:radial-gradient(circle at 100% 0,rgba(20,219,245,.24),transparent 380px),radial-gradient(circle at 0 100%,rgba(255,56,158,.18),transparent 420px),linear-gradient(135deg,#080a12,#121c2e,#080a12)}
+.stat{height:50px;display:flex;justify-content:space-between;padding:17px 30px 0;font-weight:700;font-size:15px}
+.isl{position:absolute;top:11px;left:142px;width:118px;height:33px;border-radius:20px;background:#000}
+.nav{height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:16px;color:#14dbf5}.nav b{color:#fff;position:absolute;left:0;right:0;text-align:center;pointer-events:none}
+.c{padding:16px;display:flex;flex-direction:column;gap:16px}
+.p{background:rgba(30,32,40,.82);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.lab{font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#14dbf5}.w{color:#ffbd45}.g{color:#42d98c}
+.mut{color:#9ea8bd;font-size:15px;line-height:1.35}.sm{font-size:12px}
+h1{font-size:32px;line-height:1.1;font-weight:800;letter-spacing:-.6px}h2{font-size:22px;font-weight:800;line-height:1.15}h3{font-size:17px;font-weight:700}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.btn{height:52px;border-radius:18px;background:linear-gradient(135deg,#14dbf5,#3063ff,#ff389e);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px}
+.badge{color:#ffbd45;background:rgba(255,189,69,.14);border:1px solid rgba(255,189,69,.36);border-radius:20px;font-weight:800;font-size:12px;padding:6px 11px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ic{width:42px;height:42px;border-radius:14px;background:rgba(20,219,245,.12);display:grid;place-items:center;flex:none}
+.ic svg,.i{width:22px;height:22px;fill:#14dbf5}
+.src{background:rgba(30,32,40,.8);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:9px}
+.wave{height:118px;margin:8px 0;position:relative;display:flex;align-items:center;justify-content:space-between}
+.wave i{width:3px;border-radius:2px;background:#14dbf5}.wave i.o{background:rgba(158,168,189,.24)}
+.sel{position:absolute;top:0;bottom:0;border:2px solid rgba(20,219,245,.72);border-radius:14px}
+.sl{height:28px;position:relative}.sl:before{content:"";position:absolute;top:12px;left:0;right:0;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--c) var(--v),rgba(120,120,128,.36) var(--v))}
+.sl:after{content:"";position:absolute;top:1px;left:calc(var(--v) - 13px);width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 2px 5px #0006}
+.chips{display:flex;gap:8px}.chips span{font-size:15px;padding:7px 11px;border-radius:9px;background:rgba(20,219,245,.16);color:#14dbf5}
+.chips.cat span{font-size:12px;font-weight:800;border-radius:20px;background:#1e2028;color:#9ea8bd;padding:9px 14px;white-space:nowrap}.chips.cat span:first-child{background:rgba(20,219,245,.24);color:#14dbf5}
+.art{height:78px;border-radius:18px;background:linear-gradient(135deg,#14dbf5,#3063ff,#ff389e);display:grid;place-items:center}.art svg{width:36px;height:36px;fill:#fff}
+.n{width:26px;height:26px;border-radius:50%;background:#14dbf5;color:#000;font-size:12px;font-weight:800;display:grid;place-items:center;flex:none}
+.play{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,#14dbf5,#3063ff,#ff389e);display:grid;place-items:center;flex:none}.play svg{width:24px;fill:#fff}
+</style><body><script>
+const S=new URLSearchParams(location.search).get('s')||'1';
+const P={folder:'M2 6a2 2 0 0 1 2-2h5l2 2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z',video:'M2 7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zM17.5 10.5 22 7v10l-4.500-3.500z',note:'M9 4l11-2v14.500a3.500 3 0 1 1-2-2.700V7L11 8.300V18.500a3.500 3 0 1 1-2-2.700z',mic:'M12 2a3.500 3.500 0 0 1 3.500 3.500v6a3.500 3.500 0 0 1-7 0v-6A3.500 3.500 0 0 1 12 2zM5 11h2a5 5 0 0 0 10 0h2a7 7 0 0 1-6 6.900V22h-2v-4.100A7 7 0 0 1 5 11z',spark:'M10 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM19 14l1 3 3 1-3 1-1 3-1-3-3-1 3-1z',play:'M7 4l14 8-14 8z',wave:'M3 10h2v4H3zM7 6h2v12H7zM11 3h2v18h-2zM15 7h2v10h-2zM19 10h2v4h-2z',person:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a3.500 3.500 0 1 1 0 7 3.500 3.500 0 0 1 0-7zm0 14a8 8 0 0 1-6-2.700c1-2 3.500-2.800 6-2.800s5 .8 6 2.800A8 8 0 0 1 12 20z',heart:'M12 21C5 15.500 2 12 2 8a5 5 0 0 1 10-1.500A5 5 0 0 1 22 8c0 4-3 7.500-10 13z',go:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-2 5.500L15 12l-5 4.500-1.500-1.500L12 12 8.500 9z'};
+const I=(n,s='')=>`<svg class="i" style="${s}" viewBox="0 0 24 24"><path d="${P[n]}"/></svg>`, ic=n=>`<div class="ic">${I(n)}</div>`;
+const wave=(a,b,seed)=>{let h='';for(let i=0;i<54;i++){const f=i/53,v=.16+.8*Math.abs(Math.sin(i*.31+seed)*Math.cos(i*.83+seed*2));h+=`<i class="${f>=a&&f<=b?'':'o'}" style="height:${Math.max(10,v*118)}px"></i>`}return `<div class="wave">${h}<div class="sel" style="left:${a*100}%;width:${(b-a)*100}%"></div></div>`};
+const badge='<span class="badge">3 Free</span>', sl=(v,c)=>`<div class="sl" style="--v:${v}%;--c:${c}"></div>`, C='#14dbf5',K='#ff389e';
+const tab=t=>`<div class="nav">${badge}<b>${t}</b>${I('person','width:26px;height:26px')}</div>`;
+const modal=(t,r)=>`<div class="nav"><span>Close</span><b>${t}</b><span style="font-weight:600">${r}</span></div>`;
+const trim=`<div class="p"><div class="row"><div><div class="lab" style="margin-bottom:5px">Video Audio</div><h2>Beach Day</h2></div><div class="play">${I('play')}</div></div>${wave(.2,.7,1.4)}<h3>Trim</h3>${sl(20,C)}${sl(70,K)}<div class="row mut sm" style="font-weight:700"><span>9s</span><span>22s clip</span><span>31s</span></div></div>`;
+const fades=`<div class="p"><div class="lab w">Presets</div><div class="chips"><span>8 sec</span><span>15 sec</span><span>30 sec</span><span style="color:${K};background:rgba(255,56,158,.16)">Custom</span></div><div>Fade In 0.8s${sl(27,C)}</div><div>Fade Out 1.5s${sl(50,K)}</div></div>`;
+const exp=`<div class="p"><div class="lab w">Export</div><h3>3 free exports remain.</h3><div class="mut">Exports are ringtone-ready .m4r files. Use the guide after export to install through GarageBand.</div><div class="btn">Export Ringtone</div></div>`;
+const src=(t,d,n)=>`<div class="src">${ic(n)}<h3>${t}</h3><div class="mut sm">${d}</div></div>`;
+const tone=(t,m,c)=>`<div class="src" style="padding:12px;border-radius:22px"><div class="art">${I('wave','width:36px;height:36px;fill:#fff')}</div><h3>${t}</h3><div class="mut sm">${m}</div><div class="sm" style="color:${C};font-weight:800;font-size:11px">${c}</div></div>`;
+const lib=(t,d,n,f)=>`<div class="p"><div class="row">${ic(n)}<div style="flex:1"><h3>${t}</h3><div class="mut sm" style="margin-top:3px">${d}</div></div>${I('heart',f?`fill:${K}`:'fill:none;stroke:#9ea8bd;stroke-width:2')}${I('go')}</div></div>`;
+const step=(n,t,d)=>`<div class="row" style="align-items:flex-start"><div class="n">${n}</div><div style="flex:1"><h3>${t}</h3><div class="mut sm" style="margin-top:3px">${d}</div></div></div>`;
+const X={
+1:['Make your own<br>ringtones','Trim the best part and save it as a ringtone','#FF2E74,#FF9B2F',modal('Editor','Save')+`<div class="c">${trim}${fades}${exp}</div>`],
+2:['Start with a<br>video or song','Or import a file, or record your voice','#6A3DFF,#FF3D9A',tab('Create')+`<div class="c" style="gap:18px"><div class="p" style="gap:16px"><div class="row"><span class="lab">Studio</span>${badge}</div><h1>Turn any sound into a polished iPhone ringtone.</h1><div class="mut">Import audio, extract video sound, record a voice clip, trim the best hook, add fades, then export ringtone-ready .m4r files.</div><div class="btn">Import First Sound</div></div><div class="grid">${src('Files','MP3, M4A, WAV','folder')}${src('Video','Extract audio','video')}${src('Music','Local owned files','note')}${src('Record','Voice or sound','mic')}</div></div>`],
+3:['Or pick a<br>ready-made tone','Six starter tones included','#0077FF,#19D3E6',tab('Browse')+`<div class="c"><div class="p" style="gap:10px"><div class="lab">Starter Library</div><h2>Premium starter tones ready to customize.</h2><div class="mut">Use these sounds as fast templates, then trim, fade, rename, and export them like any imported sound.</div></div><div class="chips cat"><span>All</span><span>Electronic</span><span>Luxury</span><span>Minimal</span><span>Morning</span></div><div class="grid">${tone('Neon Pulse','Bright, modern','Electronic')}${tone('Platinum Chime','Premium, clean','Minimal')}${tone('Velvet Alert','Smooth, warm','Luxury')}${tone('Orbit Tone','Wide, futuristic','Sci-Fi')}${tone('Focus Tap','Short, crisp','Text Tones')}${tone('Golden Rise','Warm, confident','Morning')}</div></div>`],
+4:['Fade in,<br>fade out','Set the length and make it sound finished','#FF2E74,#FF9B2F',modal('Editor','Save')+`<div style="overflow:hidden"><div class="c" style="margin-top:-150px">${trim}${fades}${exp}</div></div>`],
+5:['Keep every<br>tone you make','Find it, favorite it, edit it again later','#6A3DFF,#FF3D9A',tab('Library')+`<div class="c"><div class="p mut" style="border-radius:16px;padding:14px;font-size:17px">Search tones</div><div class="lab">Favorites</div>${lib('Beach Day','Video Audio - 22 sec - Exported','video',1)}${lib('Golden Rise','Starter Tone - 12 sec - Exported','spark',1)}<div class="lab">Recent Projects</div>${lib('Beach Day','Video Audio - 22 sec - Exported','video',1)}${lib('Mom calling','Recording - 8 sec - Exported','mic')}${lib('Garage demo','Files - 30 sec - Draft','folder')}${lib('Golden Rise','Starter Tone - 12 sec - Exported','spark',1)}</div>`],
+6:['Set it up,<br>step by step','A short guide with the free GarageBand app','#0077FF,#19D3E6',modal('Install','')+`<div class="c"><div class="p"><div class="lab g">Export Complete</div><h2>Beach Day-4F2A9C.m4r</h2><div class="mut">Your ringtone-ready file is saved. Use GarageBand to assign it as a ringtone or text tone.</div></div><div class="p" style="gap:14px"><div class="lab w">GarageBand Install Steps</div>${step(1,'Share the file','Tap Share File and choose GarageBand. If GarageBand is not installed, install it from the App Store first.')}${step(2,'Open in GarageBand','Long-press the imported project, then choose Share.')}${step(3,'Choose Ringtone','Select Ringtone, name it, and export.')}${step(4,'Assign','Tap Use sound as, then choose Standard Ringtone, Text Tone, or a contact.')}</div><div class="btn">Share File</div></div>`]}[S];
+document.body.style.background=`linear-gradient(150deg,${X[2]})`;
+document.body.innerHTML=`<div class="cap">${X[0]}</div><div class="sub">${X[1]}</div><div class="phone"><div class="scr"><div class="stat"><span>9:41</span><span></span></div><div class="isl"></div>${X[3]}</div></div>`;
+</script>
